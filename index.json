@@ -110,7 +110,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/tacyzo/dsh-ghost-next",
-            "commit": "2507362b25886a7ad8e756179bf8f5b9d7ac9987"
+            "commit": "77c408ab360b83b2a0694d0408f0f0d41ad56ff0"
           },
           "engines": {
             "dsh": ">=0.3.0-rc.2 <0.4.0-0"
