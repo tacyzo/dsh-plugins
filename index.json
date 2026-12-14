@@ -85,8 +85,8 @@
         "zh": "Ghost Next · 下一句预测"
       },
       "description": {
-        "en": "Next-message prediction drawn in the composer's native placeholder seat: plain gray text with no glow or gradient, up to three candidates, Tab / Shift+Tab to cycle, Enter to fill the draft (press again to send), Esc to dismiss. Uses the session's model by default or a chosen provider/model; one extra background call per completed turn.",
-        "zh": "在输入框原生占位符的位置显示下一句预测：纯灰字、无光晕、无渐变；每轮回答正常结束后生成最多 3 条候选，Tab / Shift+Tab 切换，Enter 填入草稿（再按一次才发送），Esc 忽略。默认沿用当前会话模型，也可单独指定。每条完成的回合会额外消耗一次模型调用。"
+        "zh": "在输入框原生占位符的位置显示下一句预测：纯灰字、无光晕；支持流式逐字、最多 3 条候选（Tab 切换、Enter 填入草稿、绝不自动发送）、草稿续写与历史前缀补全。设置 → 下一句预测 里有独立开关页：预测启用、流式逐字、草稿续写、历史前缀补全等全部做成开关，切换立即生效。",
+        "en": "Next-message prediction in the composer's native placeholder seat: plain gray text with no glow. Streaming preview, up to 3 candidates (Tab cycles, Enter fills the draft, never auto-sends), draft continuation and local history-prefix completion. Its own page in Settings lets you toggle prediction, streaming, draft continuation and history prefix independently."
       },
       "homepage": "https://github.com/tacyzo/dsh-ghost-next",
       "repository": {
@@ -100,7 +100,8 @@
           "ghost-text",
           "composer",
           "next-message",
-          "autocomplete"
+          "autocomplete",
+          "streaming"
         ]
       },
       "versions": [
@@ -111,6 +112,18 @@
             "type": "git",
             "url": "https://github.com/tacyzo/dsh-ghost-next",
             "commit": "1f6c47722cea2ad2090bceec0cbc01470abfa3b3"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.2 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1797260349,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/tacyzo/dsh-ghost-next",
+            "commit": "321c6327cb7e536163a0e0b3002a02e3ab91933e"
           },
           "engines": {
             "dsh": ">=0.3.0-rc.2 <0.4.0-0"
