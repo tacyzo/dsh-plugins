@@ -106,6 +106,18 @@
       },
       "versions": [
         {
+          "version": "0.3.5",
+          "publishTimestamp": 1797262743,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/tacyzo/dsh-ghost-next",
+            "commit": "7d749756e69947140820a69f6d00c76f8fcd9c94"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.2 <0.4.0-0"
+          }
+        },
+        {
           "version": "0.3.4",
           "publishTimestamp": 1797262631,
           "source": {
