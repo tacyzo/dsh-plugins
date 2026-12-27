@@ -28,6 +28,7 @@ https://raw.githubusercontent.com/tacyzo/dsh-plugins/main/index.json
 | 包名 | 说明 | 版本 |
 |---|---|---|
 | `dsh-grsai-image` | 接 grsai 原生接口（`POST /v1/api/generate`）的文生图/图生图，异步轮询、参考图引导、图形化配置，兼容 DSH 0.3+ | `0.11.0` |
+| `dsh-ghost-next` | 输入框下一句预测：流式逐字、最多 3 条候选、草稿续写与历史前缀补全，兼容 DSH 0.3/0.4（含预发布） | `0.3.8` |
 
 ## 新增一个插件
 
